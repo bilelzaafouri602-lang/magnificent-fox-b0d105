@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://agritra-tunisia-2026.netlify.app/sitemap.xml
